@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   basePath: '/test',  // Matches your GitHub repo name (include leading slash)
   assetPrefix: '/test/',  // Fixes images/CSS/JS paths
   trailingSlash: true,  // Optional: Adds trailing slashes for cleaner URLs
+  images: {
+    unoptimized: true
+  },
 };
 
 export default nextConfig;
