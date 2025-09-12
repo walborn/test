@@ -15,7 +15,7 @@ runs:
         path: |
           ~/.bun/install/cache
           node_modules
-        key: bun-cache-${{ hashFiles('bun.lockb') }}-${{ runner.os }}
+        key: bun-cache-${{ hashFiles('bun.lock') }}-${{ runner.os }}
         restore-keys: |
           bun-cache-${{ runner.os }}
 
