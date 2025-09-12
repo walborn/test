@@ -22,4 +22,4 @@ runs:
     - name: Install dependencies 🔧
       shell: bash
       if: steps.cache_dependencies.outputs.cache-hit != 'true'
-      run: bun install --frozen-lockfile :cite[2]
+      run: bun ci
